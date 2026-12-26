@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository or its results, please cite the associated preprint."
+message: "If you use this repository or its results, please cite the associated manuscript."
 title: "A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning (2017–2025)"
 authors:
   - given-names: Mohammed Saad
@@ -23,7 +23,7 @@ repository-code: "https://github.com/PPML-Research-Lab/paper1-ppml-frameworks"
 type: "software"
 version: "1.0.0"
 abstract: >
-  This repository accompanies the preprint
+  This repository accompanies the manuscript (under review)
   “A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning (2017–2025)”.
   It includes reproducible DP-SGD experiments, privacy–utility plots, threat-to-defense
   mappings, and a practitioner-focused decision matrix comparing major PPML frameworks.
