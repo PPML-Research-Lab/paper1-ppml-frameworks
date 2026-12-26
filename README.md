@@ -1,23 +1,17 @@
-# Threat-Driven Frameworks for Privacy-Preserving Machine Learning (2017–2025)
+# A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning (2017–2025)
 
-**Author:** Mohammed Saad Shareef, Syed Ahsan Ahmed  
+**Authors:** Mohammed Saad Shareef, Syed Ahsan Ahmed  
 Lords Institute of Engineering and Technology, Hyderabad, India  
 
-
- **One-Page Research Summary**  
-For a quick overview, reviewers and professors can read the concise 1-page summary:  
-
-- **[Download Research Summary (PDF)](paper/SoK_Summary.pdf)**
-- **[Download Preprint (PDF)](paper/SOK_PPML_Threat_defense.pdf)**
+*Manuscript under review; a copy is available on request.*
 
 ---
 
 ##  Overview
 
-This repository accompanies the preprint:
+This repository accompanies the manuscript (under review):
 
-**_Benchmarking the Practical Adoption of Privacy-Preserving Machine Learning:  
-A Tool-Centric and Framework-Oriented Review (2017–2025)_**
+**_A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning: Mapping Attacks, Defenses, and Framework Maturity (2017–2025)_**
 
 The repository contains all supplemental material required to **reproduce the DP-SGD experiment (Appendix A)**, generate figures, and reference framework-selection tools such as the **practitioner decision tree** and **threat→defense map**.
 
@@ -38,9 +32,9 @@ It is designed for:
 | `plot_epsilon_vs_accuracy.py` | Minimal IEEE-style privacy–utility curve generator. |
 | `notebooks/privacy_accounting.ipynb` | Interactive demo (quick mode) calling the script. |
 | `figures/` | All final paper figures (threat→defense map, decision tree, Appendix plot). |
-| `results/` | Processed CSV results used in figures (`eps_results_final.csv` or demo CSV). |
-| `paper/` | LaTeX source + preprint version (replace with final PDF). |
-| `decision_matrix.csv` | Practitioner-oriented comparison of PPML frameworks (DP, FL, HE, SMPC). |
+| `results/` | Processed CSV results used in figures (`eps_results.csv` full run, `eps_results_demo.csv` quick run). |
+| `paper/` | Bibliography (refs.bib) and PDFs. |
+| `decision matrix/decision_matrix.csv` | Practitioner-oriented comparison of PPML frameworks (DP, FL, HE, SMPC). |
 | `requirements.txt` | Reproducible environment for all scripts and notebooks. |
 
 Raw datasets (MNIST) are **not** committed and are downloaded automatically via `torchvision`.
@@ -49,26 +43,28 @@ Raw datasets (MNIST) are **not** committed and are downloaded automatically via 
 
 ## Quick Start (Reproduce Appendix A)
 
-### 1 Install dependencies
+### 1. Install dependencies
+```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
+```
 
-### 2 Run the DP-SGD experiment (quick demo)
-This runs 1 epoch, 1 seed, sigma=1.0 → fast reproducibility check.
-
+### 2. Quick demo (1 epoch, 1 seed, sigma = 1.0)
+```bash
 python run_privacy_accounting.py --quick --out results/eps_results_demo.csv
+```
 
-### 3 Generate the Privacy–Utility Curve
-python plot_epsilon_vs_accuracy.py
+### 3. Privacy–utility curve
+```bash
+python plot_epsilon_vs_accuracy.py   # writes figures/epsilon_vs_accuracy.png and .svg
+```
 
-Output saved to:
-figures/epsilon_vs_accuracy.png
-figures/epsilon_vs_accuracy.svg
-
-### 4 Full reproduction (slower; full Appendix A)
+### 4. Full reproduction (slower)
+```bash
 python run_privacy_accounting.py --epochs 15 --batch 128 --out results/eps_results_final.csv
 python plot_epsilon_vs_accuracy.py
+```
 
 
 ## Decision Matrix (Practitioner Tool)
@@ -110,12 +106,14 @@ Hardware used for primary results:
 
 If you use this repository, please cite:
 
-@article{shareef2025ppmlsurvey,
-  title={Benchmarking the Practical Adoption of Privacy-Preserving ML: A Tool-Centric and Framework-Oriented Review (2017--2025)},
-  author={Ahmed,Syed Ahsan and Shareef,Mohammed Saad},
-  year={2025},
-  journal={Preprint/ Workshop Submission},
+```bibtex
+@misc{shareef2026ppmlreview,
+  title  = {A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning: Mapping Attacks, Defenses, and Framework Maturity (2017--2025)},
+  author = {Shareef, Mohammed Saad and Ahmed, Syed Ahsan},
+  year   = {2026},
+  note   = {Manuscript under review}
 }
+```
 
 CITATION.cff is also provided.
 
