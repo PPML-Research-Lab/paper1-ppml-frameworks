@@ -33,7 +33,7 @@ It is designed for:
 | `notebooks/privacy_accounting.ipynb` | Interactive demo (quick mode) calling the script. |
 | `figures/` | All final paper figures (threat→defense map, decision tree, Appendix plot). |
 | `results/` | Processed CSV results used in figures (`eps_results.csv` full run, `eps_results_demo.csv` quick run). |
-| `paper/` | Bibliography (refs.bib) and PDFs. |
+| `paper/` | Bibliography (refs.bib). |
 | `decision matrix/decision_matrix.csv` | Practitioner-oriented comparison of PPML frameworks (DP, FL, HE, SMPC). |
 | `requirements.txt` | Reproducible environment for all scripts and notebooks. |
 
